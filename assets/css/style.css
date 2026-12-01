@@ -1,0 +1,229 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+   ========================================= */
+
+/* Remove margens e espaçamentos padrões do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define a fonte principal e a cor de fundo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fb;
+    color: #202b36;
+    line-height: 1.6;
+}
+
+/* Centraliza o conteúdo e limita sua largura */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+
+/* Azul escuro transmite confiança e profissionalismo */
+header {
+    background-color: #123b5d;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+/* Organiza o título e o menu na mesma linha */
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+/* Remove os marcadores da lista do menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+/* Estilização dos links do menu */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+/* Muda a cor quando o usuário passa o mouse */
+nav a:hover {
+    color: #8ed8ff;
+}
+
+/* =========================================
+   DESTAQUE PRINCIPAL
+   ========================================= */
+
+/* Azul transmite tranquilidade e combina com a identidade esportiva */
+.destaque {
+    background-color: #dceefa;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.destaque h2 {
+    color: #123b5d;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.destaque p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* Botão de chamada para ação */
+.botao {
+    display: inline-block;
+    background-color: #176b9c;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Efeito visual ao passar o mouse no botão */
+.botao:hover {
+    background-color: #0d456b;
+}
+
+/* =========================================
+   SEÇÕES GERAIS
+   ========================================= */
+
+/* Espaçamento consistente entre as seções */
+.secao {
+    padding: 65px 0;
+}
+
+.secao h2 {
+    color: #123b5d;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.secao p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   PRODUTOS
+   ========================================= */
+
+/* Fundo levemente azulado para diferenciar a seção */
+.produtos {
+    background-color: #eaf2f8;
+}
+
+/* Organiza os produtos em colunas */
+.lista-produtos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Cartões individuais dos produtos */
+.produto {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    width: 30%;
+    min-width: 230px;
+    border: 1px solid #d3e1eb;
+    text-align: center;
+}
+
+/* Títulos dos produtos */
+.produto h3 {
+    color: #176b9c;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   CONTATO
+   ========================================= */
+
+.contato {
+    text-align: center;
+}
+
+.contato p {
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+
+/* Mantém o rodapé em azul escuro para combinar com o cabeçalho */
+footer {
+    background-color: #123b5d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+   ========================================= */
+
+/* Ajusta o layout para telas menores, como celulares */
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .destaque {
+        padding: 60px 15px;
+    }
+
+    .destaque h2 {
+        font-size: 30px;
+    }
+
+    .lista-produtos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .produto {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .secao {
+        padding: 45px 0;
+    }
+}
