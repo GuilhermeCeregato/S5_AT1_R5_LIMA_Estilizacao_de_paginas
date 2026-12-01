@@ -1,229 +1,607 @@
-/* =========================================
-   CONFIGURAÇÕES GERAIS
-   ========================================= */
 
-/* Remove margens e espaçamentos padrões do navegador */
+/* ==========================================
+   ARENA PRO SPORTS
+   Estilo visual da página institucional
+   ========================================== */
+
+/* Configurações gerais */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-/* Define a fonte principal e a cor de fundo da página */
+:root {
+    --azul-escuro: #092b49;
+    --azul: #075b9a;
+    --azul-vivo: #1686c5;
+    --azul-claro: #eaf4fa;
+    --verde: #79a88b;
+    --branco: #ffffff;
+    --preto: #172b3b;
+    --cinza: #6d7c88;
+    --fundo: #f5f8fa;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f8fb;
-    color: #202b36;
-    line-height: 1.6;
+    background: var(--branco);
+    color: var(--preto);
+    line-height: 1.7;
 }
 
-/* Centraliza o conteúdo e limita sua largura */
+a {
+    text-decoration: none;
+}
+
 .container {
     width: 90%;
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
-/* =========================================
-   CABEÇALHO
-   ========================================= */
-
-/* Azul escuro transmite confiança e profissionalismo */
-header {
-    background-color: #123b5d;
-    color: #ffffff;
-    padding: 20px 0;
+.secao {
+    padding: 100px 0;
 }
 
-/* Organiza o título e o menu na mesma linha */
-header .container {
+/* Cabeçalho azul */
+
+.cabecalho {
+    width: 100%;
+    background: var(--azul-escuro);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+.cabecalho-conteudo {
+    height: 85px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
 }
 
-header h1 {
-    font-size: 28px;
+.logo {
+    color: var(--branco);
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -1px;
 }
 
-/* Remove os marcadores da lista do menu */
-nav ul {
-    list-style: none;
+.logo span {
+    color: #78c8f0;
+}
+
+.menu {
     display: flex;
-    gap: 25px;
+    gap: 38px;
 }
 
-/* Estilização dos links do menu */
-nav a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.3s;
+.menu a {
+    color: #e4edf4;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-/* Muda a cor quando o usuário passa o mouse */
-nav a:hover {
-    color: #8ed8ff;
+.menu a:hover {
+    color: #78c8f0;
 }
 
-/* =========================================
-   DESTAQUE PRINCIPAL
-   ========================================= */
+/* Banner de apresentação */
 
-/* Azul transmite tranquilidade e combina com a identidade esportiva */
-.destaque {
-    background-color: #dceefa;
-    text-align: center;
-    padding: 90px 20px;
-}
-
-.destaque h2 {
-    color: #123b5d;
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.destaque p {
-    font-size: 18px;
-    max-width: 650px;
-    margin: 0 auto 25px;
-}
-
-/* Botão de chamada para ação */
-.botao {
-    display: inline-block;
-    background-color: #176b9c;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 5px;
-    transition: background-color 0.3s;
-}
-
-/* Efeito visual ao passar o mouse no botão */
-.botao:hover {
-    background-color: #0d456b;
-}
-
-/* =========================================
-   SEÇÕES GERAIS
-   ========================================= */
-
-/* Espaçamento consistente entre as seções */
-.secao {
-    padding: 65px 0;
-}
-
-.secao h2 {
-    color: #123b5d;
-    font-size: 30px;
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.secao p {
-    font-size: 16px;
-    margin-bottom: 15px;
-}
-
-/* =========================================
-   PRODUTOS
-   ========================================= */
-
-/* Fundo levemente azulado para diferenciar a seção */
-.produtos {
-    background-color: #eaf2f8;
-}
-
-/* Organiza os produtos em colunas */
-.lista-produtos {
+.hero {
+    min-height: 620px;
+    position: relative;
     display: flex;
     justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-/* Cartões individuais dos produtos */
-.produto {
-    background-color: #ffffff;
-    padding: 25px;
-    border-radius: 8px;
-    width: 30%;
-    min-width: 230px;
-    border: 1px solid #d3e1eb;
+    align-items: center;
     text-align: center;
+    color: var(--branco);
+
+    background:
+        linear-gradient(
+            rgba(5, 32, 55, 0.82),
+            rgba(5, 32, 55, 0.82)
+        ),
+        url("https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
 }
 
-/* Títulos dos produtos */
-.produto h3 {
-    color: #176b9c;
-    font-size: 21px;
-    margin-bottom: 12px;
+.hero-conteudo {
+    max-width: 850px;
+    padding: 80px 20px;
 }
 
-/* =========================================
-   CONTATO
-   ========================================= */
+.hero-tag {
+    color: #9bd3b1;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
 
-.contato {
+.hero h1 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.12;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #78c8f0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #e1edf5;
+    font-size: 17px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 15px 30px;
+    background: var(--azul-vivo);
+    color: var(--branco);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: var(--branco);
+    color: var(--azul-escuro);
+    transform: translateY(-3px);
+}
+
+.hero-indicador {
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    width: 100%;
     text-align: center;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #d6e6f0;
 }
 
-.contato p {
+.hero-indicador span {
+    display: inline-block;
+    width: 25px;
+    height: 2px;
+    background: #79c8ef;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+/* Diferenciais */
+
+.diferenciais {
+    background: var(--branco);
+    padding: 45px 0;
+    border-bottom: 1px solid #e9eff3;
+}
+
+.diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.diferenciais-grid > div {
+    text-align: center;
+    padding: 10px;
+}
+
+.diferencial-icon {
+    display: block;
+    color: var(--azul-vivo);
+    font-size: 25px;
+    font-weight: 900;
     margin-bottom: 10px;
 }
 
-/* =========================================
-   RODAPÉ
-   ========================================= */
-
-/* Mantém o rodapé em azul escuro para combinar com o cabeçalho */
-footer {
-    background-color: #123b5d;
-    color: #ffffff;
-    text-align: center;
-    padding: 20px;
+.diferenciais h3 {
+    color: var(--azul-escuro);
+    font-size: 15px;
+    letter-spacing: 1px;
 }
 
-/* =========================================
-   RESPONSIVIDADE
-   ========================================= */
+.diferenciais p {
+    color: var(--cinza);
+    font-size: 13px;
+}
 
-/* Ajusta o layout para telas menores, como celulares */
-@media (max-width: 768px) {
+/* Títulos das seções */
 
-    header .container {
+.titulo {
+    max-width: 780px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.titulo > span,
+.contato-conteudo > span {
+    color: var(--azul-vivo);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.titulo h2 {
+    color: var(--azul-escuro);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin: 17px 0;
+}
+
+.titulo h2 strong {
+    color: var(--azul-vivo);
+}
+
+.titulo p {
+    color: var(--cinza);
+    font-size: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Sobre */
+
+.sobre {
+    background: var(--branco);
+}
+
+.sobre-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.sobre-foto {
+    min-height: 390px;
+    border-radius: 7px;
+    background:
+        linear-gradient(rgba(8,43,73,0.08), rgba(8,43,73,0.08)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85");
+
+    background-size: cover;
+    background-position: center;
+    box-shadow: 12px 12px 0 var(--azul-claro);
+}
+
+.sobre-descricao h3 {
+    font-size: 27px;
+    color: var(--azul-escuro);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.sobre-descricao p {
+    font-size: 14px;
+    color: var(--cinza);
+    margin-bottom: 17px;
+}
+
+.link {
+    display: inline-block;
+    color: var(--azul);
+    font-size: 12px;
+    font-weight: 900;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.link:hover {
+    color: var(--verde);
+}
+
+/* Produtos */
+
+.produtos {
+    background: var(--fundo);
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.produto-card {
+    background: var(--branco);
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(8,43,73,0.06);
+    transition: 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(8,43,73,0.13);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.produto-card:hover img {
+    transform: scale(1.04);
+}
+
+.produto-info {
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.produto-info span {
+    color: var(--verde);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.produto-info h3 {
+    color: var(--azul-escuro);
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.produto-info p {
+    color: var(--cinza);
+    font-size: 13px;
+}
+
+/* Chamada de destaque */
+
+.impacto {
+    min-height: 390px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--branco);
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(rgba(5,35,59,0.88), rgba(5,35,59,0.88)),
+        url("https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.impacto-conteudo > span {
+    color: #9bd3b1;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.impacto h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 20px 0 30px;
+}
+
+.botao-branco {
+    background: var(--branco);
+    color: var(--azul-escuro);
+}
+
+.botao-branco:hover {
+    background: var(--azul-claro);
+}
+
+/* Contato */
+
+.contato {
+    background: var(--branco);
+    text-align: center;
+}
+
+.contato-conteudo {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contato h2 {
+    color: var(--azul-escuro);
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.contato h2 strong {
+    color: var(--azul-vivo);
+}
+
+.contato p {
+    color: var(--cinza);
+    font-size: 15px;
+    margin: 0 auto 30px;
+    max-width: 550px;
+}
+
+.contato .botao {
+    background: var(--azul);
+}
+
+.contato .botao:hover {
+    background: var(--azul-escuro);
+    color: var(--branco);
+}
+
+/* Rodapé */
+
+.rodape {
+    background: var(--azul-escuro);
+    color: var(--branco);
+    padding: 55px 0 20px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.rodape-conteudo p {
+    color: #c1d2df;
+    font-size: 13px;
+}
+
+.rodape nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 15px 0 30px;
+}
+
+.rodape nav a {
+    color: #dce8f0;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.rodape nav a:hover {
+    color: #78c8f0;
+}
+
+.rodape-final {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    text-align: center;
+    color: #a7bdcc;
+    font-size: 11px;
+}
+
+/* Responsividade para tablets */
+
+@media (max-width: 900px) {
+    .sobre-conteudo {
+        gap: 35px;
+    }
+
+    .produtos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produto-card:last-child {
+        grid-column: 1 / -1;
+        width: 70%;
+        justify-self: center;
+    }
+}
+
+/* Responsividade para celulares */
+
+@media (max-width: 650px) {
+    .secao {
+        padding: 70px 0;
+    }
+
+    .cabecalho-conteudo {
         flex-direction: column;
+        justify-content: center;
+        padding: 20px 0;
+        gap: 18px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .sobre-foto {
+        min-height: 280px;
+    }
+
+    .sobre-descricao {
         text-align: center;
     }
 
-    nav ul {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
+    .produtos-grid {
+        grid-template-columns: 1fr;
     }
 
-    .destaque {
-        padding: 60px 15px;
-    }
-
-    .destaque h2 {
-        font-size: 30px;
-    }
-
-    .lista-produtos {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .produto {
+    .produto-card:last-child {
+        grid-column: auto;
         width: 100%;
-        max-width: 400px;
     }
 
-    .secao {
-        padding: 45px 0;
+    .produto-card img {
+        height: 240px;
+    }
+
+    .impacto {
+        min-height: 340px;
+    }
+
+    .contato h2 {
+        font-size: 34px;
+    }
+
+    .rodape nav {
+        gap: 15px 22px;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .menu {
+        gap: 10px 14px;
+    }
+
+    .menu a {
+        font-size: 11px;
     }
 }

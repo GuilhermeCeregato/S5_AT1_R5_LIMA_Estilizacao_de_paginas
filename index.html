@@ -1,121 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Arena Pro Sports - Produtos esportivos para todos os momentos.">
+    <meta name="description" content="Arena Pro Sports - Sua loja de artigos esportivos.">
     <title>Arena Pro Sports</title>
-
-    <!-- Vincula o arquivo CSS externo -->
     <link rel="stylesheet" href="assets/css/estilo.css">
 </head>
-
 <body>
 
-    <!-- Cabeçalho e menu de navegação -->
-    <header>
-        <div class="container">
-            <h1>Arena Pro Sports</h1>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a href="#inicio" class="logo">ARENA<span>PRO</span></a>
 
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
+            <nav class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
             </nav>
         </div>
     </header>
 
-    <!-- Seção principal -->
     <main>
 
-        <section id="inicio" class="destaque">
-            <div class="container">
-                <h2>Supere seus limites!</h2>
+        <!-- Apresentação -->
+        <section class="hero" id="inicio">
+            <div class="hero-conteudo">
+                <span class="hero-tag">ARENA PRO SPORTS</span>
+
+                <h1>VIVA O ESPORTE.<br><span>SUPERE LIMITES.</span></h1>
+
                 <p>
-                    Encontre os melhores produtos esportivos para alcançar
-                    seus objetivos e melhorar seu desempenho.
+                    Seu desempenho começa com as escolhas certas.
+                    Encontre qualidade, conforto e confiança em cada movimento.
                 </p>
-                <a href="#produtos" class="botao">Conheça nossos produtos</a>
+
+                <a href="#produtos" class="botao">CONHEÇA NOSSOS PRODUTOS</a>
+            </div>
+
+            <div class="hero-indicador">
+                <span></span>
+                MOVIMENTO • SAÚDE • CONQUISTA
             </div>
         </section>
 
-        <!-- Seção sobre a empresa -->
-        <section id="sobre" class="secao">
-            <div class="container">
-                <h2>Sobre a Arena Pro Sports</h2>
+        <!-- Diferenciais -->
+        <section class="diferenciais">
+            <div class="container diferenciais-grid">
+                <div>
+                    <span class="diferencial-icon">01</span>
+                    <h3>QUALIDADE</h3>
+                    <p>Produtos selecionados para você.</p>
+                </div>
 
-                <p>
-                    A Arena Pro Sports é uma empresa especializada na venda
-                    de produtos esportivos, oferecendo qualidade, conforto
-                    e confiança para pessoas que buscam uma vida mais ativa.
-                </p>
+                <div>
+                    <span class="diferencial-icon">02</span>
+                    <h3>DESEMPENHO</h3>
+                    <p>Equipamentos para sua evolução.</p>
+                </div>
 
-                <p>
-                    Nosso objetivo é incentivar a prática de atividades
-                    físicas, disponibilizando produtos que atendam às
-                    necessidades de atletas e amantes do esporte.
-                </p>
+                <div>
+                    <span class="diferencial-icon">03</span>
+                    <h3>CONFIANÇA</h3>
+                    <p>Mais segurança em cada escolha.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Seção de produtos -->
-        <section id="produtos" class="secao produtos">
+        <!-- Sobre -->
+        <section class="sobre secao" id="sobre">
             <div class="container">
-                <h2>Nossos Produtos</h2>
+                <div class="titulo">
+                    <span>QUEM SOMOS</span>
+                    <h2>O esporte nos movimenta.<br><strong>A sua evolução nos inspira.</strong></h2>
+                    <p>
+                        Conheça a Arena Pro Sports e descubra nossa paixão
+                        por incentivar um estilo de vida mais ativo.
+                    </p>
+                </div>
 
-                <div class="lista-produtos">
+                <div class="sobre-conteudo">
+                    <div class="sobre-foto"></div>
 
-                    <article class="produto">
-                        <h3>Roupas Esportivas</h3>
+                    <div class="sobre-descricao">
+                        <h3>Mais do que produtos, oferecemos possibilidades.</h3>
+
                         <p>
-                            Roupas confortáveis e resistentes para acompanhar
-                            você durante seus exercícios.
+                            A Arena Pro Sports é uma empresa fictícia dedicada
+                            à comercialização de produtos esportivos.
                         </p>
+
+                        <p>
+                            Nosso objetivo é proporcionar acesso a produtos
+                            que unem qualidade, conforto e funcionalidade,
+                            incentivando a prática de atividades físicas
+                            e a busca por uma vida mais saudável.
+                        </p>
+
+                        <a href="#produtos" class="link">DESCUBRA NOSSAS CATEGORIAS →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Produtos -->
+        <section class="produtos secao" id="produtos">
+            <div class="container">
+
+                <div class="titulo">
+                    <span>NOSSAS CATEGORIAS</span>
+                    <h2>ENCONTRE O QUE <strong>MOVE VOCÊ.</strong></h2>
+                    <p>
+                        Produtos para diferentes modalidades e objetivos.
+                        Escolha sua categoria e prepare-se para evoluir.
+                    </p>
+                </div>
+
+                <div class="produtos-grid">
+
+                    <article class="produto-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+                            alt="Tênis esportivo vermelho"
+                        >
+                        <div class="produto-info">
+                            <span>01 / CALÇADOS</span>
+                            <h3>Calçados esportivos</h3>
+                            <p>
+                                Conforto e estabilidade para acompanhar
+                                seu ritmo.
+                            </p>
+                        </div>
                     </article>
 
-                    <article class="produto">
-                        <h3>Calçados</h3>
-                        <p>
-                            Tênis desenvolvidos para oferecer conforto,
-                            estabilidade e desempenho.
-                        </p>
+                    <article class="produto-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"
+                            alt="Academia com equipamentos fitness"
+                        >
+                        <div class="produto-info">
+                            <span>02 / EQUIPAMENTOS</span>
+                            <h3>Equipamentos fitness</h3>
+                            <p>
+                                Tudo para tornar seus treinos
+                                mais completos.
+                            </p>
+                        </div>
                     </article>
 
-                    <article class="produto">
-                        <h3>Acessórios</h3>
-                        <p>
-                            Equipamentos e acessórios para complementar
-                            seus treinos e atividades esportivas.
-                        </p>
+                    <article class="produto-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+                            alt="Pessoa praticando atividade física"
+                        >
+                        <div class="produto-info">
+                            <span>03 / VESTUÁRIO</span>
+                            <h3>Roupas esportivas</h3>
+                            <p>
+                                Liberdade de movimento e conforto
+                                para sua rotina.
+                            </p>
+                        </div>
                     </article>
 
                 </div>
             </div>
         </section>
 
-        <!-- Seção de contato -->
-        <section id="contato" class="secao contato">
-            <div class="container">
-                <h2>Entre em contato</h2>
+        <!-- Frase de impacto -->
+        <section class="impacto">
+            <div class="impacto-conteudo">
+                <span>SUA JORNADA COMEÇA AGORA</span>
+                <h2>O limite está apenas<br>no próximo passo.</h2>
+                <a href="#contato" class="botao botao-branco">FALE CONOSCO</a>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="contato secao" id="contato">
+            <div class="container contato-conteudo">
+                <span>ENTRE EM CONTATO</span>
+                <h2>Vamos juntos nessa<br><strong>jornada?</strong></h2>
 
                 <p>
-                    Ficou interessado em nossos produtos?
-                    Entre em contato e conheça nossas opções.
+                    Quer saber mais sobre nossos produtos?
+                    Entre em contato com a Arena Pro Sports.
                 </p>
 
-                <p><strong>Email:</strong> contato@arenaprosports.com</p>
-                <p><strong>Telefone:</strong> (19) 99999-9999</p>
+                <a href="mailto:contato@arenaprosports.com" class="botao">
+                    ENVIE UMA MENSAGEM →
+                </a>
             </div>
         </section>
 
     </main>
 
     <!-- Rodapé -->
-    <footer>
-        <p>&copy; 2026 Arena Pro Sports. Todos os direitos reservados.</p>
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape-conteudo">
+                <a href="#inicio" class="logo">ARENA<span>PRO</span></a>
+
+                <p>O esporte transforma. A Arena acompanha você.</p>
+
+                <nav>
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#produtos">Produtos</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+            </div>
+
+            <div class="rodape-final">
+                © 2026 Arena Pro Sports — Todos os direitos reservados.
+            </div>
+        </div>
     </footer>
 
 </body>
